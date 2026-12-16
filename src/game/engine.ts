@@ -867,7 +867,7 @@ export class Game {
     if (this.phase === 'freeze' || this.phase === 'ended') { this.animateBot(b, dt, 0); return; }
 
     b.think -= dt; b.seenT -= dt;
-    if (b.think <= 0) { b.think = .13; this.botThink(b); }
+    if (b.think <= 0) { b.think = .25; this.botThink(b); }
     if (b.target && (b.target === 'player' ? !this.alive : !b.target.alive)) b.target = null;
 
     const comp = this.o.mode === 'competitive';
